@@ -1,0 +1,310 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+header{
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+}
+header a{
+    color: white;
+
+}
+/* .hellobro{
+    position: sticky;
+    top: 0px;
+} */
+.mela_babu{
+    position: relative;
+    bottom: 0;
+    right: 0;
+    display: flex;
+}
+.heroic{}
+.hellobro a{
+    margin: 10px;
+    text-decoration: none;
+    color: black;
+    padding: 5px;   
+}
+.hellobro a:hover{
+    transition: 0.5s ease-in-out;
+    color: orangered;
+    border-top-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+.fb1_father{
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0px;
+    background-color: white;
+}
+.fb1_father_child2{
+    display: flex;
+    margin: 10px;
+    padding: 10px;
+    justify-content: space-evenly;
+}
+.fb1_father_child2 span{
+    margin-left: 10px;
+}
+.hr-short-fs{
+    font-size: 5px;
+}
+#canvas-btn-border{
+    border-top: transparent;
+    border-left:  transparent;
+    border-right: transparent;
+    border-bottom: solid 1px black;
+}
+.fb2_child1{
+    display: flex;
+    justify-content: space-evenly;
+}
+.dangergaming{
+    display: none;
+}
+/* .bigbaby{
+    padding-left: 60px;
+    margin-left: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} */
+/* .swiper{
+    width: 500px !important;
+    height: 500px !important;
+    display: flex;
+    justify-content: left;
+} */
+@media screen and (min-width: 0px) and (max-width: 600px){
+    .dangergaming{
+        display: block;
+    /* flex-direction: ; */
+    }
+    .hellobro{
+        display: none;
+    }
+    
+}
+/* .hellobaby{
+margin-right: 40px;    flex-direction: column;
+} */
+/* .mycutiebaby{
+    background: url(./im/2\ \(1\).jpg);
+    height: 80vh;
+} */
+.munababy{
+    background-color: rgb(230, 224, 224)  ;
+    height: 200px;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.oyoyoyo{
+    font-size: 60px;
+}
+.monsterboy{
+    height: 70vh;
+    display: flex;
+    justify-content: space-between;
+
+    /* align-items: center; */
+
+}
+.monsterbaby{
+    font-size: 20px;
+    /* color: #bbadad; */
+}
+.monsterbaby2{
+    flex-direction: column;
+}
+.monsterbaby2 a{
+    text-decoration: none;
+}
+.monsterbaby2 a:hover{
+    text-decoration: block;
+}
+.monsterbaby3{
+    width: 70px;
+}
+.myhonesty{
+    flex-direction: column;
+}
+.honestybaby{
+    height: 10vh;
+    /* background-color: rgb(70, 66, 66); */
+}
+.villanboy{
+    align-items: center;
+    justify-content: space-between;
+}
+.align-item-center{
+    align-items: center;
+}
+.moneyboyhere{
+    background: url(./im/sky-clouds-cinematic-clouds-wallpaper-7_1562-744.avif);
+    width: 98.5vw;
+    height: 90vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    opacity: 0.7;
+    /* background: rgba(0, 0, 0, 0) */
+}
+.nowshowhere a{
+    text-decoration: none;
+    color: white;
+}
+.honeyboy{
+    background-color: black;
+}
+/* .honeyboy:hover{
+} */
+
+.mysonababy{
+    width: 98vw;
+    height: 80vh;
+}
+.big-babby{
+    border-left: transparent;
+    border-right: transparent;
+}
+.border-right-transparents{
+    border-right: transparent;
+}
+.border-left-transparent{
+    border-left: transparent;
+}
+.crose-of-relative{
+    margin-bottom: 55vh;
+}
+.funyboy-2{
+    display: none;
+}
+.safezone-crose-2{
+    display: none;
+}
+.defender-2{
+    display: none;
+}
+.crose-of-relative-part-2{
+    display: none;
+    height: 70vh;
+}
+.img-boy{
+    width: 300px;
+    height: 500px;
+    margin: 1px;
+}
+.mybabyboy{
+    /* z-index: 1; */
+    position: absolute !important;
+    bottom: 0px;
+    /* top: -40px !important; */
+    /* margin-top: 0px; */
+
+    /* width: 10px !important; */
+}
+.baby-battle{
+    background-color: rgb(53, 51, 51);
+}
+.a-d{
+    text-decoration: none;
+    color: rgb(219, 219, 219);
+}
+/* .baby-monster{
+
+} */
+.giftsboyishere-2{
+    display: none !important;
+}
+.baby-boy{
+    /* background-color: orangered; */
+    background: url(./im/category\ 2\ tops.jpg);
+    /* opacity: 0.7; */
+    height: 100vh;
+    /* width: 100vw; */
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.aboutus-ceo-2{
+    display: none !important;
+}
+.display-in-mobile-none-in-lg-block{
+    display: block !important;
+}
+.display-in-mobile-block-in-lg-none{
+    display: none !important;
+}
+.hunterbaby{
+    padding: 10px 60px 10px 60px;
+    /* text-align: center; */
+    justify-content: center;
+}
+.killar-baby-2{
+    display: none;
+}
+.hardy-line{
+    position: relative;
+    bottom: 20px;
+}
+@media screen and (min-width: 0px) and (max-width: 600px) {
+    .funyboy{
+        display: none;
+    }
+    .display-in-mobile-block-in-lg-none{
+    display: block !important;
+    }
+    .display-in-mobile-none-in-lg-block{
+    display: none !important;
+    }
+    .aboutus-ceo-2{
+        display: block !important;
+    }
+    .aboutus-ceo{
+        display: none;
+    }
+    .baby-monster{
+        display: none !important;
+    }
+    .giftsboyishere-2{
+        display: block !important;
+    }
+    .funyboy-2{
+        display: block;
+    }
+    .monsterboy{
+        display: none;
+    }
+    .honestybaby{
+        display: none;
+    }
+    .safezone{
+        height: max-content;
+    }
+    .safezone-2{
+        /* display: none; */
+        height: 100vh !important;
+    }
+    .safezone-crose-2{
+        display: block;
+        /* background-color: orangered; */
+        height: 100vh;
+        padding-top: 40vh;
+    }
+    .defender-2{
+        display: block;
+        height: 10vh;
+        background-color: white;
+    }
+    .crose-of-relative{
+        display: none;
+    }
+    .crose-of-relative-part-2{
+        display: block;
+    }
+}
